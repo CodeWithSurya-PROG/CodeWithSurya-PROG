@@ -1,143 +1,117 @@
-<div align="center">
+# 🚀 Hi, I'm Surya
 
-# 🚀 Hi, I'm Surya 👋
+🎓 B.Tech Student
+📊 Aspiring Data Analyst
+💪 Passionate about Data Analytics and Business Intelligence
 
-### 🎓 B.Tech Student | 📊 Aspiring Data Analyst | 💡 Lifelong Learner
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights+📊;Future+Data+Analyst+🚀;Learning+Every+Day+💡;Python+%7C+SQL+%7C+Power+BI" alt="Typing SVG" />
-
-</div>
-
----
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## 🌟 About Me
 
-🎓 B.Tech Student at **:contentReference[oaicite:0]{index=0}**
+• Currently pursuing B.Tech at Aditya University
+• Learning Data Analytics step by step
+• Building strong foundations in Python and SQL
+• Interested in solving real-world problems using data
+• Focused on campus placements and career growth
 
-📊 Aspiring Data Analyst
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-💪 Building skills in Data Analytics & Business Intelligence
+## 🚀 Learning Journey
 
-🎯 Goal: Crack a Data Analyst Placement
+### 💻 Programming Skills
 
-📚 Learning consistently and growing every day
+🔄 Python
+🔄 SQL
+🔄 Git & GitHub
 
----
+### 📊 Data Analytics Skills
 
-## 🚀 Current Learning Path
+🔄 Excel
+🔄 Power BI
+🔄 Statistics
+🔄 Data Cleaning
 
-### 💻 Programming
-- 🐍 Python
-- 🗄️ SQL
-- 🌿 Git & GitHub
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-### 📊 Data Analytics
-- 📈 Excel
-- 📉 Power BI
-- 📚 Statistics
-- 📋 Data Cleaning
+## 🛠️ Skills In Progress
 
----
+Python        ▓▓▓░░░░░░░ 30%
 
-## 🛠️ Skills Progress
+SQL           ▓▓▓░░░░░░░ 30%
 
-| Skill | Progress |
-|--------|----------|
-| 🐍 Python | 🟨🟨⬜⬜⬜ 40% |
-| 🗄️ SQL | 🟨🟨⬜⬜⬜ 40% |
-| 📈 Excel | 🟨🟨🟨⬜⬜ 50% |
-| 📉 Power BI | 🟨⬜⬜⬜⬜ 20% |
-| 📊 Statistics | 🟨⬜⬜⬜⬜ 20% |
-| 🌿 Git & GitHub | 🟨🟨⬜⬜⬜ 40% |
+Excel         ▓▓▓▓░░░░░░ 40%
 
----
+Power BI      ▓▓░░░░░░░░ 20%
 
-## 🗺️ Data Analyst Roadmap
+Statistics    ▓▓░░░░░░░░ 20%
 
-```text
-Python 🐍
-   ↓
-SQL 🗄️
-   ↓
-Excel 📊
-   ↓
-Power BI 📈
-   ↓
-Data Cleaning 🧹
-   ↓
-Data Visualization 📉
-   ↓
-Projects 🚀
-   ↓
-Data Analyst 💼
-```
+Git & GitHub  ▓▓▓░░░░░░░ 30%
 
----
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-## 📈 2026 Goals
+## 📈 Data Analyst Roadmap
 
-✅ Complete Python Fundamentals
+Python
+↓
+SQL
+↓
+Excel
+↓
+Power BI
+↓
+Data Cleaning
+↓
+Data Visualization
+↓
+Projects
+↓
+Data Analyst
 
-✅ Master SQL Basics
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-✅ Build 3 Data Analysis Projects
+## 🎯 2026 Goals
 
-✅ Create Power BI Dashboards
+☑ Complete Python Fundamentals
 
-✅ Upload Projects to GitHub
+☑ Master SQL Basics
 
-✅ Prepare for Data Analyst Placements
+☑ Learn Excel for Data Analysis
 
----
+☑ Build 3 Data Analytics Projects
 
-## 🔥 Tech Stack
+☑ Create Interactive Dashboards
 
-<p align="center">
+☑ Upload Projects to GitHub
 
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+☑ Prepare for Placements
 
-</p>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
----
+## 📚 Current Focus
 
-## 📊 GitHub Stats
+✓ Python Programming
 
-<p align="center">
+✓ SQL Queries
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+✓ Data Cleaning
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+✓ Power BI Dashboards
 
-</p>
+✓ Statistics for Data Analysis
 
----
+✓ Problem Solving
 
-## 🎯 Current Mission
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-```yaml
-Learning:
-  - Python
-  - SQL
-  - Excel
-  - Power BI
-  - Statistics
+## 💡 Mindset
 
-Building:
-  - Data Analysis Projects
-  - Power BI Dashboards
+Learn → Practice → Build Projects → Improve → Repeat
 
-Target:
-  - Data Analyst Placement 🚀
-```
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
----
+### ✨ Quote
 
-<div align="center">
+"Small progress every day leads to big results."
 
-### 💡 Quote of the Day
+🚀 Future Data Analyst in Progress...
 
-✨ "Small progress every day leads to big results." ✨
-
-⭐ Thanks for visiting my profile!
-
-</div>
