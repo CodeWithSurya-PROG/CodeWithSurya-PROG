@@ -1,57 +1,54 @@
-# Hi 👋 I'm Surya
+# Hi, I'm Surya 👋
 
-<div align="center">
+🎓 B.Tech Student at Aditya University, Surampalem
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&size=35&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;Data+Analytics+Enthusiast;Java+%7C+Python+%7C+SQL;Always+Learning+New+Things)](https://git.io/typing-svg)
+📊 Aspiring Data Analyst
 
-</div>
+💪 Currently building my skills in Data Analytics and Business Intelligence
 
----
+## 🚀 Learning Journey
 
-# 💫 About Me
+### Currently Learning
+- Python
+- SQL
+- Excel
+- Power BI
+- Statistics for Data Analysis
+- Git & GitHub
 
-💻 Full Stack Developer  
-📊 Data Analytics Enthusiast  
-🚀 Passionate about coding and learning new technologies  
-🎯 Goal: Become a successful software developer  
+### Roadmap
+- Python for Data Analysis (Pandas, NumPy, Matplotlib)
+- Advanced SQL
+- Data Visualization
+- Dashboard Development
+- Business Analytics
+- Data Cleaning & Transformation
 
----
+## 🛠️ Skills In Progress
 
-# 🛠 Tech Stack
+| Skill | Status |
+|---------|---------|
+| Python | Learning 🔄 |
+| SQL | Learning 🔄 |
+| Excel | Learning 🔄 |
+| Power BI | Learning 🔄 |
+| Statistics | Learning 🔄 |
+| Git & GitHub | Learning 🔄 |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## 📈 2026 Goals
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+- Complete Python Fundamentals
+- Master SQL Basics
+- Build 3 Data Analysis Projects
+- Create Interactive Power BI Dashboards
+- Upload Projects to GitHub
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+## 🎯 Career Goal
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+To become a Data Analyst and solve real-world business problems using data.
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 📚 Current Focus
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Learning every day and building a strong foundation in data analytics.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-# 📈 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=CodeWithSurya-PROG&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-
----
-
-# 🔥 GitHub Streak
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=CodeWithSurya-PROG&theme=tokyonight&hide_border=false)
-
----
-
-# 🌐 Connect With Me
-
-- LinkedIn: https://linkedin.com/
-- Email: yourmail@gmail.com
-
----
-
-⭐ “Consistency beats motivation.”
+> Small progress every day leads to big results.
